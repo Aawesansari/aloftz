@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aloft — AI-Powered Digital Marketing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#"><img src="aloftz.jpg" alt="Aloft" class="logo-img" />Aloft</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#strategy" class="nav-cta">Free Strategy Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-badge">AI-Powered Marketing</span>
+        <h1>Turn your brand into a<Br /><span class="accent">growth engine</span></h1>
+        <p>We combine artificial intelligence with proven marketing strategies to drive SEO, ads, content, and social media — so you can focus on what matters.</p>
+        <div class="hero-actions">
+          <a href="#strategy" class="btn btn-primary">Get Your Free Strategy Call</a>
+          <a href="#services" class="btn btn-outline">See Services</a>
+        </div>
+      </div>
+      <div class="hero-graphic">
+        <div class="graphic-ring">
+          <div class="ring-segment s1">SEO</div>
+          <div class="ring-segment s2">ADS</div>
+          <div class="ring-segment s3">CONTENT</div>
+          <div class="ring-segment s4">SOCIAL</div>
+          <div class="ring-center">AI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">What We Do</span>
+        <h2>Full-stack marketing,<Br />powered by AI</h2>
+        <p>Every service is optimised with machine learning and real-time data — not guesswork.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"></div>
+          <h3>SEO</h3>
+          <p>Dominate search rankings with AI-driven keyword research, technical audits, and content optimisation that adapts to algorithm changes.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"></div>
+          <h3>AI Marketing</h3>
+          <p>Predictive analytics, automated campaign management, and personalisation at scale — your marketing runs on intelligence, not intuition.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"></div>
+          <h3>Paid Ads</h3>
+          <p>Smart bidding, audience segmentation, and creative testing across Google, Meta, LinkedIn, and more — maximum ROI on every dollar.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"></div>
+          <h3>Content</h3>
+          <p>Blogs, whitepapers, video scripts, and web copy that ranks and converts — generated and refined with NLP models for your brand voice.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"></div>
+          <h3>Social Media</h3>
+          <p>AI-powered scheduling, sentiment analysis, and engagement optimisation across every platform — build communities that grow your business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / STATS -->
+  <section class="section section-dark" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label light">Why Aloft</span>
+          <h2>We speak human.<Br />We scale with machines.</h2>
+          <p>Aloft was built for a simple reason: most agencies rely on outdated methods and bloated overhead. We flip that — using AI to automate the heavy lifting so our strategists can focus on creativity, relationship, and results.</p>
+          <p>Every campaign is measured, tested, and iterated in real-time. You get the transparency of a dashboard with the depth of a dedicated partner.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-number" data-target="5">0</span>
+            <span class="stat-label">Clients Served</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="10%">0</span>
+            <span class="stat-label">Avg. ROI Multiple</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="100">0</span>
+            <span class="stat-label">Satisfaction %</span>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY CALL / CTA -->
+  <section class="section" id="strategy">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-text">
+          <span class="section-label">Zero cost. Real value.</span>
+          <h2>Book your free strategy call</h2>
+          <p>Tell us about your goals and we'll map out a personalised AI-powered marketing plan — no obligation, just actionable insight.</p>
+        </div>
+        <form class="cta-form" id="strategyForm">
+          <div class="form-row">
+            <input type="text" placeholder="Your name" required id="formName" />
+          </div>
+          <div class="form-row">
+            <input type="email" placeholder="Email address" required id="formEmail" />
+          </div>
+          <div class="form-row">
+            <select required id="formService">
+              <option value="">I'm interested in…</option>
+              <option value="seo">SEO</option>
+              <option value="ai-marketing">AI Marketing</option>
+              <option value="ads">Paid Ads</option>
+              <option value="content">Content</option>
+              <option value="social">Social Media</option>
+              <option value="all">All of the above</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <textarea rows="3" placeholder="Tell us about your business (optional)" id="formMessage"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Get My Free Strategy Call</button>
+          <p class="form-disclaimer">No spam. We'll reply within 24 hours.</p>
+          <div class="form-message" id="formMessageBox"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label light">Get in touch</span>
+          <h2>Let's grow together</h2>
+          <p>Whether you're a startup ready to scale or an established brand looking to modernise — we'd love to hear from you.</p>
+          <div class="contact-details">
+            <div class="contact-item">📧 hello@aloftmarketing.com</div>
+            <div class="contact-item">📞 +1 (555) 000-ALOFT</div>
+            <div class="contact-item">📍 San Francisco, CA</div>
+          </div>
+        </div>
+        <div class="contact-social">
+          <h3>Follow us</h3>
+          <div class="social-links">
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Twitter / X</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Aloft — AI-Powered Digital Marketing</p>
+      <p class="footer-copy">&copy; 2026 Aloft. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
